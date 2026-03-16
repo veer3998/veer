@@ -35,9 +35,11 @@ const Footer = () => {
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">BS</span>
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_clinical-consultancy/artifacts/od9ermi2_ChatGPT%20Image%20Mar%2017%2C%202026%2C%2001_50_32%20AM.png" 
+                alt="Biomedical Sentre Logo" 
+                className="h-12 w-auto"
+              />
               <div className="flex flex-col">
                 <span className="font-bold text-white text-lg leading-tight">
                   {companyInfo.shortName}
