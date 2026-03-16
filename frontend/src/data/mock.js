@@ -82,7 +82,7 @@ export const services = [
 export const projects = [
   {
     id: 1,
-    title: "Multi-Specialty Hospital - Mumbai",
+    title: "Tathastu Hospital & Research Center - Lucknow",
     category: "Hospital Planning",
     description: "Complete 150-bed multi-specialty hospital planning with NABH compliance",
     image: "https://images.unsplash.com/photo-1769147555720-71fc71bfc216",
@@ -98,11 +98,11 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Clinic Registration - Delhi",
-    category: "Compliance",
-    description: "Complete legal compliance and registration for specialty clinic",
-    image: "https://images.pexels.com/photos/3845129/pexels-photo-3845129.jpeg",
-    details: "All regulatory approvals and licensing completed"
+    title: "Dayaram Verma Multispeciality Hospital & Trauma Center - Ambedkar Nagar",
+    category: "Hospital Planning",
+    description: "Complete multi-specialty hospital with trauma center and NABH compliance",
+    image: "https://customer-assets.emergentagent.com/job_clinical-consultancy/artifacts/1hf1sb9o_DJI_0261.jpg",
+    details: "Full service hospital planning including emergency trauma center"
   },
   {
     id: 4,
