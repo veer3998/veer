@@ -47,6 +47,12 @@ const About = () => {
       role: "Chief Architect Consultant",
       image: "https://images.pexels.com/photos/5452189/pexels-photo-5452189.jpeg",
       description: "Hospital infrastructure specialist"
+    },
+    {
+      name: "Veer",
+      role: "Co-founder & Head of Medical Equipment Services",
+      image: "https://images.pexels.com/photos/5998477/pexels-photo-5998477.jpeg",
+      description: "Medical equipment specialist with extensive experience"
     }
   ];
 
