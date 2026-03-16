@@ -33,7 +33,7 @@ const About = () => {
     {
       name: "Komal Singh",
       role: "Founder & CEO",
-      image: "https://images.pexels.com/photos/5998477/pexels-photo-5998477.jpeg",
+      image: "https://customer-assets.emergentagent.com/job_clinical-consultancy/artifacts/byovjlso_WhatsApp%20Image%202026-02-24%20at%201.38.29%20PM%20%281%29.jpeg",
       description: "11+ years in healthcare planning"
     },
     {
