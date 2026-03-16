@@ -17,7 +17,8 @@ const Footer = () => {
       { name: 'Healthcare Planning', path: '/services' },
       { name: 'Equipment Planning', path: '/services' },
       { name: 'Legal Compliance', path: '/services' },
-      { name: 'Environmental Compliance', path: '/services' }
+      { name: 'Environmental Compliance', path: '/services' },
+      { name: 'Medical Equipment Services', path: '/services' }
     ],
     support: [
       { name: 'Contact Us', path: '/contact' },
