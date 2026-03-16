@@ -98,11 +98,11 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Dayaram Verma Multispeciality Hospital & Trauma Center - Ambedkar Nagar",
-    category: "Hospital Planning",
-    description: "Complete multi-specialty hospital with trauma center and NABH compliance",
+    title: "Dayaram Verma Multispeciality Hospital & Trauma Center - Ambedkar nagar",
+    category: "Compliance",
+    description: "Complete legal compliance and registration for specialty clinic",
     image: "https://customer-assets.emergentagent.com/job_clinical-consultancy/artifacts/1hf1sb9o_DJI_0261.jpg",
-    details: "Full service hospital planning including emergency trauma center"
+    details: "All regulatory approvals and licensing completed"
   },
   {
     id: 4,
