@@ -4,7 +4,7 @@ import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
 import { 
   Building, Activity, FileText, Leaf, Users, 
-  CheckCircle, Award, Shield, ArrowRight, Star 
+  CheckCircle, Award, Shield, ArrowRight, Star, Wrench 
 } from 'lucide-react';
 import { companyInfo, services, projects, testimonials, whyChooseUs } from '../data/mock';
 import { useToast } from '../hooks/use-toast';
@@ -26,7 +26,8 @@ const Home = () => {
     users: Users,
     checkCircle: CheckCircle,
     award: Award,
-    shield: Shield
+    shield: Shield,
+    wrench: Wrench
   };
 
   const handleInputChange = (e) => {

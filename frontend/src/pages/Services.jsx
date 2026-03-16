@@ -2,7 +2,7 @@ import React from 'react';
 import { Card, CardContent } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 import { Link } from 'react-router-dom';
-import { Building, Activity, FileText, Leaf, Check, ArrowRight } from 'lucide-react';
+import { Building, Activity, FileText, Leaf, Check, ArrowRight, Wrench } from 'lucide-react';
 import { services } from '../data/mock';
 
 const Services = () => {
@@ -10,7 +10,8 @@ const Services = () => {
     building: Building,
     activity: Activity,
     fileText: FileText,
-    leaf: Leaf
+    leaf: Leaf,
+    wrench: Wrench
   };
 
   return (

@@ -6,8 +6,8 @@ export const companyInfo = {
   tagline: "Complete Healthcare Infrastructure Planning & Compliance Solutions",
   description: "Leading healthcare consultancy providing comprehensive planning, compliance, and infrastructure solutions for hospitals, clinics, and diagnostic centers across India.",
   email: "info@biomedicalsentre.com",
-  phone: "+91 98765 43210",
-  whatsapp: "+919876543210",
+  phone: "+91 9455019708",
+  whatsapp: "+919455019708",
   address: "123 Healthcare Plaza, Medical District, Mumbai, Maharashtra 400001"
 };
 
@@ -63,6 +63,19 @@ export const services = [
       "Environmental impact guidance for healthcare facilities"
     ],
     image: "https://images.pexels.com/photos/7089021/pexels-photo-7089021.jpeg"
+  },
+  {
+    id: 5,
+    title: "Medical Equipment Services",
+    icon: "wrench",
+    description: "Comprehensive medical equipment services including installation, maintenance, and calibration.",
+    features: [
+      "Installation and commissioning of medical equipment",
+      "Preventive maintenance of healthcare equipment",
+      "Biomedical equipment management support",
+      "Equipment calibration and performance checks"
+    ],
+    image: "https://images.unsplash.com/photo-1516549655169-df83a0774514"
   }
 ];
 
