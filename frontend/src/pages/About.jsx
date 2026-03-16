@@ -40,7 +40,7 @@ const About = () => {
       name: "Ajay Kumar Dubey",
       role: "MBBS, MD(Radiologist)",
       image: "https://images.pexels.com/photos/6129494/pexels-photo-6129494.jpeg",
-      description: "Expert in NABH & regulatory affairs"
+      description: "Co-founder & Compliance Expert | Expert in NABH & regulatory affairs"
     },
     {
       name: "Veer Bahadur Singh",
