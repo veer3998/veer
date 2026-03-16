@@ -31,20 +31,20 @@ const About = () => {
 
   const team = [
     {
-      name: "Dr. Arun Kumar",
+      name: "Komal Singh",
       role: "Founder & CEO",
       image: "https://images.pexels.com/photos/5998477/pexels-photo-5998477.jpeg",
-      description: "20+ years in healthcare planning"
+      description: "11+ years in healthcare planning"
     },
     {
-      name: "Priya Sharma",
-      role: "Head of Compliance",
+      name: "Ajay Kumar Dubey",
+      role: "MBBS, MD(Radiologist)",
       image: "https://images.pexels.com/photos/6129494/pexels-photo-6129494.jpeg",
       description: "Expert in NABH & regulatory affairs"
     },
     {
-      name: "Rajesh Patel",
-      role: "Chief Consultant",
+      name: "Veer Bahadur Singh",
+      role: "Chief Architect Consultant",
       image: "https://images.pexels.com/photos/5452189/pexels-photo-5452189.jpeg",
       description: "Hospital infrastructure specialist"
     }
@@ -73,7 +73,7 @@ const About = () => {
             <div className="space-y-6">
               <h2 className="text-3xl font-bold text-gray-900">Our Story</h2>
               <p className="text-gray-600 leading-relaxed">
-                Founded in 2009, Biomedical Sentre Healthcare Solutions has been at the forefront of healthcare consultancy in India. What started as a small team of passionate healthcare professionals has grown into a leading consultancy firm serving over 50 healthcare institutions across the country.
+                Founded in 2026, Biomedical Sentre Healthcare Solutions has been at the forefront of healthcare consultancy in India. What started as a small team of passionate healthcare professionals has grown into a leading consultancy firm serving over 50 healthcare institutions across the country.
               </p>
               <p className="text-gray-600 leading-relaxed">
                 Our expertise spans across healthcare architectural planning, equipment procurement, regulatory compliance, and environmental management. We take pride in our comprehensive approach that ensures every aspect of your healthcare facility meets the highest standards of quality and compliance.
