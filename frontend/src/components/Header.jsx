@@ -26,7 +26,7 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
             <img 
-              src="https://customer-assets.emergentagent.com/job_clinical-consultancy/artifacts/od9ermi2_ChatGPT%20Image%20Mar%2017%2C%202026%2C%2001_50_32%20AM.png" 
+              src="https://customer-assets.emergentagent.com/job_clinical-consultancy/artifacts/786ehp0b_ChatGPT%20Image%20Mar%2019%2C%202026%2C%2002_37_17%20PM.png" 
               alt="Biomedical Sentre Logo" 
               className="h-12 w-auto"
             />
