@@ -1,0 +1,123 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "principles": [
+      "Fusion over Imitation: Mix disparate disciplines.",
+      "Emotion First: Design decisions map to feelings.",
+      "Content is King: Tell a story.",
+      "Zoom In: Use bold close-ups.",
+      "Negative Space: Value empty areas.",
+      "Contrast: Light vs Dark, Rough vs Smooth."
+    ],
+    "anti_patterns": [
+      "No purple/teal defaults.",
+      "No Inter font for headings.",
+      "No symmetrical boredom.",
+      "No gradient overload."
+    ]
+  },
+  "visual_language": {
+    "theme_name": "The Void & The Pulse",
+    "theme_mode": "dark",
+    "colors": {
+      "background": "#050505",
+      "foreground": "#F8FAFC",
+      "primary": "#00E599",
+      "primary_foreground": "#000000",
+      "secondary": "#3B82F6",
+      "secondary_foreground": "#FFFFFF",
+      "accent": "#10B981",
+      "muted": "#1E293B",
+      "muted_foreground": "#94A3B8",
+      "border": "#1E293B",
+      "card": "#0A0A0A",
+      "card_foreground": "#F8FAFC"
+    },
+    "typography": {
+      "headings": {
+        "family": "Outfit",
+        "weights": ["500", "700"],
+        "letter_spacing": "-0.02em"
+      },
+      "body": {
+        "family": "Plus Jakarta Sans",
+        "weights": ["400", "500"],
+        "line_height": "1.6"
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "weights": ["400"]
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "backdrop-blur-xl bg-black/40 border border-white/10",
+      "neon_glow": "shadow-[0_0_20px_rgba(0,229,153,0.3)]",
+      "gradient_border": "bg-gradient-to-r from-white/10 to-transparent",
+      "noise_texture": "url('data:image/svg+xml,...') opacity-5"
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "spacing": {
+      "section_gap": "py-24 md:py-32",
+      "element_gap": "gap-8"
+    },
+    "grids": {
+      "bento_expert": "grid grid-cols-1 md:grid-cols-3 gap-6",
+      "feature_list": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-[0_0_15px_rgba(0,229,153,0.4)] transition-all duration-300 rounded-none uppercase tracking-wider font-bold text-sm px-8 py-4",
+      "secondary": "border border-white/20 hover:bg-white/5 text-white transition-all duration-300 rounded-none uppercase tracking-wider font-bold text-sm px-8 py-4",
+      "ghost": "text-muted-foreground hover:text-white transition-colors uppercase tracking-widest text-xs"
+    },
+    "cards": {
+      "glass": "bg-black/40 backdrop-blur-md border border-white/10 hover:border-primary/50 transition-colors duration-500 rounded-xl overflow-hidden group",
+      "solid": "bg-card border border-border hover:border-primary transition-colors duration-300"
+    },
+    "inputs": {
+      "minimal": "bg-transparent border-b border-white/20 focus:border-primary focus:outline-none px-0 py-4 text-lg w-full transition-colors placeholder:text-white/20"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1771013304380-dfaf9f928de6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwZGlnaXRhbCUyMGZpbmFuY2lhbCUyMGRhdGElMjB2aXN1YWxpemF0aW9uJTIwYWJzdHJhY3QlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzQwMzcwMTN8MA&ixlib=rb-4.1.0&q=85",
+      "trading_chart": "https://images.pexels.com/photos/6203470/pexels-photo-6203470.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "office_meeting": "https://images.pexels.com/photos/7108269/pexels-photo-7108269.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "crypto_nodes": "https://images.unsplash.com/photo-1639825752750-5061ded5503b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwyfHxzdG9jayUyMG1hcmtldCUyMHRyYWRpbmclMjBjaGFydCUyMGNhbmRsZSUyMHN0aWNrJTIwZ3JhcGglMjBuZW9uJTIwZGFya3xlbnwwfHx8fDE3NzQwMzcwMTV8MA&ixlib=rb-4.1.0&q=85",
+      "abstract_lines": "https://images.unsplash.com/photo-1760387252509-ecef38b4936e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwZGlnaXRhbCUyMGZpbmFuY2lhbCUyMGRhdGElMjB2aXN1YWxpemF0aW9uJTIwYWJzdHJhY3QlMjBkYXJrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzQwMzcwMTN8MA&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "stroke-1"
+    }
+  },
+  "motion": {
+    "scroll": "Use 'lenis' for smooth scrolling.",
+    "reveal": "Use framer-motion. Initial: { opacity: 0, y: 20 }, WhileInView: { opacity: 1, y: 0 }, Viewport: { once: true }.",
+    "hover": "Scale 1.02 on cards, brightness-125 on text.",
+    "ticker": "Use 'react-fast-marquee' for the live market data ticker."
+  },
+  "instructions_to_main_agent": [
+    "1. Setup: Install 'lucide-react', 'framer-motion', '@studio-freight/lenis', 'react-fast-marquee'.",
+    "2. Fonts: Import 'Outfit' and 'Plus Jakarta Sans' from Google Fonts in index.css.",
+    "3. Theme: Force DARK mode. Set body background to #050505.",
+    "4. Components: Create a reusable 'Section' component that includes the standard padding and max-width.",
+    "5. Hero: Full-screen height (min-h-screen). Use 'hero_bg' as a darkened background image. Centered typography: 'Algorithmic Precision for the Modern Era'.",
+    "6. Ticker: Place a sleek, infinite scrolling ticker just below the Hero or at the very top. Use 'react-fast-marquee'.",
+    "7. Features: Use a 'Bento Grid' layout. Glassmorphism cards with distinct neon borders on hover.",
+    "8. Charts: Use 'recharts' or Shadcn Charts for the 'Strategy Performance' section. Make them look technical (thin lines, gradients).",
+    "9. Contact: Use the minimalist input style. No boxy default inputs.",
+    "10. Footer: Massive typography for the brand name. Multi-column links.",
+    "11. COMPLIANCE: Add a visible disclaimer in the footer about 'Past performance is not indicative of future results'."
+  ],
+  "universal_guidelines": [
+    "Avoid gradients for text unless it's a very subtle shine.",
+    "Don't center everything. Use asymmetry.",
+    "Use 2x more padding than you think is necessary.",
+    "Micro-interactions are mandatory for every clickable element.",
+    "Ensure high contrast for text (WCAG AA)."
+  ]
+}
