@@ -11,7 +11,7 @@ const AboutSection = () => {
     {
       icon: <Cpu size={28} strokeWidth={1.5} />,
       title: 'Who We Are',
-      description: 'FOSCC Capital & Research is a quantitative trading firm specializing in algorithmic strategies across diverse financial instruments. Our team combines deep market expertise with cutting-edge technology.',
+      description: 'FOSCC Research Capital is a quantitative trading firm specializing in algorithmic strategies across diverse financial instruments. Our team combines deep market expertise with cutting-edge technology.',
     },
     {
       icon: <Target size={28} strokeWidth={1.5} />,

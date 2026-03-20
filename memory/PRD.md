@@ -1,7 +1,7 @@
-# FOSCC Capital & Research Pvt Ltd - Website PRD
+# FOSCC Research Capital Pvt Ltd - Website PRD
 
 ## Original Problem Statement
-Create a modern, professional, and high-performance website for FOSCC Capital & Research Pvt Ltd - an algorithmic trading company specializing in quantitative trading, strategy development, and financial research.
+Create a modern, professional, and high-performance website for FOSCC Research Capital Pvt Ltd - an algorithmic trading company specializing in quantitative trading, strategy development, and financial research.
 
 ## User Personas
 1. **Institutional Investors** - Looking for systematic trading partnerships

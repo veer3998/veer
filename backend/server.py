@@ -71,7 +71,7 @@ class NewsletterSubscriptionCreate(BaseModel):
 # Routes
 @api_router.get("/")
 async def root():
-    return {"message": "FOSCC Capital & Research API"}
+    return {"message": "FOSCC Research Capital API"}
 
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):

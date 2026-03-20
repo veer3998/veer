@@ -50,12 +50,11 @@ const Footer = () => {
                 </div>
                 <div>
                   <span className="text-white font-bold text-2xl font-['Outfit'] block leading-tight">FOSCC</span>
-                  <span className="text-muted-foreground text-xs uppercase tracking-widest">Capital & Research</span>
+                  <span className="text-muted-foreground text-xs uppercase tracking-widest">Research Capital</span>
                 </div>
               </div>
               <p className="text-muted-foreground leading-relaxed mb-6 max-w-sm">
-                Algorithmic trading and quantitative research firm specializing in 
-                systematic strategies across global financial markets.
+                Algorithmic trading and quantitative research firm specializing in systematic strategies across global financial markets.
               </p>
               {/* Social Links */}
               <div className="flex items-center gap-4">
@@ -166,14 +165,14 @@ const Footer = () => {
             <strong className="text-[#EF4444]">Risk Warning:</strong> Trading in financial instruments carries a high level of risk and may not be suitable for all investors. 
             Past performance is not indicative of future results. The information provided on this website is for educational and informational purposes only and 
             should not be considered as investment advice. You should carefully consider your investment objectives, level of experience, and risk appetite before 
-            trading. Never invest money you cannot afford to lose. FOSCC Capital & Research Pvt Ltd does not guarantee any specific results or returns.
+            trading. Never invest money you cannot afford to lose. FOSCC Research Capital Pvt Ltd does not guarantee any specific results or returns.
           </p>
         </motion.div>
 
         {/* Bottom Bar */}
         <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-white/5">
           <p className="text-sm text-muted-foreground mb-4 md:mb-0">
-            © {currentYear} FOSCC Capital & Research Pvt Ltd. All rights reserved.
+            © {currentYear} FOSCC Research Capital Pvt Ltd. All rights reserved.
           </p>
           <p className="text-xs text-muted-foreground">
             Made with precision in India
