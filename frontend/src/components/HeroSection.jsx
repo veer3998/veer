@@ -41,7 +41,7 @@ const HeroSection = () => {
             className="inline-flex items-center gap-2 glass px-4 py-2 rounded-full mb-8"
           >
             <div className="w-2 h-2 bg-[#00E599] rounded-full animate-pulse" />
-            <span className="text-sm text-muted-foreground uppercase tracking-wider">Quantitative Research Firm</span>
+            <span className="text-sm text-muted-foreground uppercase tracking-wider">FOSCC Research Capital</span>
           </motion.div>
 
           {/* Headline */}
@@ -55,7 +55,7 @@ const HeroSection = () => {
 
           {/* Subtext */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-12 leading-relaxed">
-            We combine rigorous quantitative research, advanced automation, and disciplined 
+            FOSCC Research Capital combines rigorous quantitative research, advanced automation, and disciplined 
             risk management to navigate complex financial markets systematically.
           </p>
 

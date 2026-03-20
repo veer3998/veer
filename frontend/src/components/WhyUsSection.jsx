@@ -46,7 +46,7 @@ const WhyUsSection = () => {
           >
             <span className="text-[#00E599] uppercase tracking-widest text-sm font-medium">Why Choose Us</span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-['Outfit'] text-white mt-4 mb-6">
-              The FOSCC{' '}
+              The FOSCC Research Capital{' '}
               <span className="gradient-text">Advantage</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">

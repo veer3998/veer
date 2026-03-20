@@ -71,7 +71,7 @@ const ContactSection = () => {
               <span className="gradient-text">Conversation</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-12">
-              Interested in learning more about our quantitative trading approaches? 
+              Interested in learning more about FOSCC Research Capital's quantitative trading approaches? 
               Reach out to discuss partnership opportunities or to learn how systematic 
               strategies can align with your investment objectives.
             </p>

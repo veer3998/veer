@@ -64,7 +64,7 @@ const RiskSection = () => {
                 "The goal of a successful trader is to make the best trades. 
                 <span className="text-[#00E599]"> Money is secondary.</span>"
               </p>
-              <p className="text-muted-foreground text-sm mt-2">— Our Trading Philosophy</p>
+              <p className="text-muted-foreground text-sm mt-2">— FOSCC Research Capital Philosophy</p>
             </div>
           </motion.div>
 
