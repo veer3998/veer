@@ -54,7 +54,10 @@ const Navbar = () => {
             <div className="w-10 h-10 bg-[#00E599] flex items-center justify-center">
               <span className="text-black font-bold text-lg font-['Outfit']">F</span>
             </div>
-            <span className="text-white font-bold text-xl font-['Outfit'] hidden sm:block">FOSCC</span>
+            <div className="hidden sm:block">
+              <span className="text-white font-bold text-xl font-['Outfit'] block leading-tight">FOSCC</span>
+              <span className="text-muted-foreground text-[10px] uppercase tracking-widest">Research Capital</span>
+            </div>
           </motion.a>
 
           {/* Desktop Navigation */}
