@@ -34,7 +34,7 @@ const Header = () => {
               <span className="font-bold text-gray-900 text-lg leading-tight">
                 {companyInfo.shortName}
               </span>
-              <span className="text-xs text-blue-600">Healthcare Solutions</span>
+              <span className="text-xs text-blue-600"></span>
             </div>
           </Link>
 

@@ -1,14 +1,14 @@
 // Mock data for Biomedical Sentre Healthcare Solutions
 
 export const companyInfo = {
-  name: "Biomedical Sentre Healthcare Solutions Private Limited",
+  name: "Sentre Biomedical Healthcare Private Limited",
   shortName: "Biomedical Sentre",
   tagline: "Complete Healthcare Infrastructure Planning & Compliance Solutions",
   description: "Leading healthcare consultancy providing comprehensive planning, compliance, and infrastructure solutions for hospitals, clinics, and diagnostic centers across India.",
   email: "info@biomedicalsentre.com",
   phone: "+91 9455019708",
   whatsapp: "+919455019708",
-  address: "123 Healthcare Plaza, Medical District, Mumbai, Maharashtra 400001"
+  address: "1st Floor, Centre point, No 102, Residency Rd, opposite Najarjuna hotel, Ashok Nagar, Bengaluru, Karnataka 560025"
 };
 
 export const services = [
